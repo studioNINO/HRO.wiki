@@ -2,7 +2,9 @@
 
 * Wat kan hij zoal?
 * Welke zintuigen heeft een Q Edison (afferent, inputs)
+
 Detecteert geluid, obstakels, licht en traceert een lijn.
+
 * Welke actuatoren? (efferent, outputs)
 * Hoe kan ik programmeren?
 * Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
