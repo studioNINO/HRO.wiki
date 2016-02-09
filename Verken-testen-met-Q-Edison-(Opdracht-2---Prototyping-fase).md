@@ -1,12 +1,16 @@
 **ontdek de Q Edison als prototyping platform**
 
-wat kan hij zoal?
-welke zintuigen heeft een Q Edison (afferent, inputs)
-welke actuatoren? (efferent, outputs)
-hoe kan ik programmeren?
-welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
-welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
-Definition of done
+_Wat kan hij zoal?_
+
+Welke zintuigen heeft een Q Edison (afferent, inputs)
+
+
+Welke actuatoren? (efferent, outputs)
+Hoe kan ik programmeren?
+Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
+Welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken et een Q Edison?
+
+_Definition of done_
 
 lijst van inputs en outputs van de Q Edison
 lijst van bouwstenen voor flows met parameters
