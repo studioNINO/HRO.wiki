@@ -3,7 +3,7 @@
 * Wat kan hij zoal?
 * Welke zintuigen heeft een Q Edison (afferent, inputs)
 
-Detecteert geluid, obstakels, licht en traceert een lijn.
+Buzzer, Clap detector, Left light sensor, Left Infra-red Led, Barcode scanner, Sound sensors, Line tracking, 
 
 * Welke actuatoren? (efferent, outputs)
 * Hoe kan ik programmeren?
