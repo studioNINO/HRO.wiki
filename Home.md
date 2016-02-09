@@ -128,3 +128,7 @@ Planning
 12:00 - 12:25: Individueel 20 vragen bedenken
 12:25 - 12:45: Registreren
 
+https://scontent.xx.fbcdn.net/hphotos-xal1/v/t34.0-12/12722085_10204702026665182_1691571168_n.jpg?oh=3df8b551923495d1932b365488be4c2d&oe=56BBF952
+
+https://scontent.xx.fbcdn.net/hphotos-xtf1/v/t34.0-12/12665873_10201217091865350_1625172136_n.jpg?oh=b7e9c434c8c12b39f448229499275e3f&oe=56BC38BC
+
