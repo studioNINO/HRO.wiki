@@ -17,7 +17,7 @@ De edison heeft een rij-systeem, twee infa-rood led's, een piezo buzzer en twee 
 Je kan programmeren met de software 'edware'. Deze is op de website gratis te openen via je browser. De programmeertaal bestaat uit verschillende handelingen die je in een volgorde aan de edison door kan geven. Door verschillende handelingen achter elkaar te zetten kan je bijvoorbeeld twee edison's met elkaar laten worstelen. 
 
 * Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
-- 
+
 
 * Welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken et een Q Edison?
 
