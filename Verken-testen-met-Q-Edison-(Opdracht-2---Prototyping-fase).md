@@ -4,6 +4,7 @@ _Wat kan hij zoal?_
 
 Welke zintuigen heeft een Q Edison (afferent, inputs)
 
+Detecteert geluid, obstakels, licht en traceert een lijn.
 
 Welke actuatoren? (efferent, outputs)
 Hoe kan ik programmeren?
