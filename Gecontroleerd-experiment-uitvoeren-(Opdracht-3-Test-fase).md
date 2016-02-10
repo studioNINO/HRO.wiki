@@ -44,7 +44,8 @@ https://www.youtube.com/watch?v=46R7Tnz0Fno
 -------------------------------------------------------------------
 
 Neem kennis van deze Science Guide
-`http://www.themypteacher.com/uploads/9/8/9/0/9890564/science_inquiry_guide_next_chapter.pdf`
+http://www.themypteacher.com/uploads/9/8/9/0/9890564/science_inquiry_guide_next_chapter.pdf
+
 breng de volgende begrippen visueel in kaart:
 * facts
 * hypothesis
