@@ -59,6 +59,7 @@
 - registreer de individuele aspecten op je eigen, indivuele wiki
 - reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
 
+_Nino_
 Verschil tussen perceptie en gewaarwording
 
 Een robot heeft perceptie, hij kan dingen in zijn omgeving meten (in de fysieke ruimte). Alleen een robot heeft geen mentale ruimte en heeft dus ook geen gewaarwording. Hij kan niet voelen en denken en dus ook niet gewaarworden. Een mens heeft ook perceptie want een mens kan ook meten en waarnemen en een mens heeft ook een mentale ruimte waardoor een mens kan gewaarworden. 
