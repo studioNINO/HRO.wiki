@@ -28,6 +28,10 @@ Bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment
 maak dit aanschouwelijk met behulp van de Q Edison
 leg dit op video vast
 
+Video:
+
+https://www.youtube.com/watch?v=EY_Qhdq8DgE
+
 Definition of done
 
 * video op youtube, vimeo of ...
