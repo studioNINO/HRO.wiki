@@ -9,3 +9,16 @@ Definition of done
 - registreer de teamaspecten op je Wiki van je team
 - registreer de individuele aspecten op je eigen, indivuele wiki
 - reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
+
+----------------------------------------------------------------------------------------------------------------
+
+* laat zien met een video dat de menselijke maat van toepassing is op drones
+* benadruk waar het verschil zit in omgang met sensorische informatie
+* verwijs naar mens-wetenschappelijke literatuur
+* individueel: geef een beschouwing waar het essentiele verschil blijkt tussen perceptie en gewaarwording.
+
+**Definition of done**
+
+* video, te vinden op bijvoorbeeld youtube of vimeo, of ...
+* vindbaar gemaakt in de team wiki
+* individueel: beschouwing op je eigen wiki
