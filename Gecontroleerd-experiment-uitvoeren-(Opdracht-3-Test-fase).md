@@ -7,7 +7,7 @@ Eerst observeert hij zijn omgeving en bedenkt een hypothesis, vervolgens bedenkt
 
 Fases: Observeren, Hypothesis, Test Bedenken, Experiment, Resultaat
 
-bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment
+Bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment
 maak dit aanschouwelijk met behulp van de Q Edison
 leg dit op video vast
 
