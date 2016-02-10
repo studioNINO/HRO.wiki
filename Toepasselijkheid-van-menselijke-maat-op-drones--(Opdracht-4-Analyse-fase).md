@@ -1,6 +1,40 @@
 - beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) 
 - elke student ten minste vijf
+
+**Nino**
+
+1. Eigen wil
+2. Emoties
+3. Culturele gevoeligheid
+4. Religie
+5. Perceptie
+
+**Joelle**
+
+1. Emoties
+2. Gevoel
+3. Pijn
+4. Eigen mening
+5. Geloof
+
 - beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
+
+**Nino**
+
+1. Waarnemen
+2. Bewegen
+3. Autonoom
+4. Opdrachten uitvoeren
+5. Werken
+
+**Joelle**
+
+1. Bewegen
+2. Commando's uitvoeren
+3. Waarnemen
+4. Meten
+5. Reageren (op geluid)
+
 - welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 
 Definition of done
