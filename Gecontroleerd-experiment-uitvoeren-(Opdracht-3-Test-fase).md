@@ -2,6 +2,9 @@ kijk deze twee filmpjes;
 * The scientific method
 * Test your hypothesis
 
+In dit filmpje zie je een poppetje die demonstreert hoe je een test uitvoert aan de hand van een hypothesis.
+Eerst observeert hij zijn omgeving en bedenkt een hypothesis, vervolgens bedenkt hij 3 tests. Hij test zijn tests voor een periode en uiteindelijk komt hij met resultaten. En het resultaat is dat de planten sneller groeien als ze bij een raam staan.
+
 bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment
 maak dit aanschouwelijk met behulp van de Q Edison
 leg dit op video vast
