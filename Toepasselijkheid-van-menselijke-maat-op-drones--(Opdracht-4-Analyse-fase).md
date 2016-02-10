@@ -72,6 +72,12 @@ Een robot heeft perceptie, hij kan dingen in zijn omgeving meten (in de fysieke 
 _Ashley_
 
 Bij gewaarwording neemt de mens waardoor stimuli uit de omgeving. Daar hebben we zintuigen voor nodig. De zintuigen die de mens beschikt zijn gezichtsvermogen, reukzin, smaakzin, tastzin en het gehoor. Perceptie is de manier waarop je deze waarnemingen binnen krijgt en deze interpreteert. 
+
+_Joelle_
+
+Perceptie is het waarnemen van dingen uit je omgeving. Je bent bezig met het registreren en meten van dingen. Hier heb je bepaalde prikkels voor nodig. Perceptie is iets wat drones en robots ook hebben. De Edison kan bijvoorbeeld licht waarnemen en afstanden meten, dit is sensorische input. 
+Gewaarwording is feitelijk hetgeen dat we hebben waargenomen gaan verwerken, zodat er begrepen wordt wat je precies hebt waargenomen. 
+
 ----------------------------------------------------------------------------------------------------------------
 
 * laat zien met een video dat de menselijke maat van toepassing is op drones
