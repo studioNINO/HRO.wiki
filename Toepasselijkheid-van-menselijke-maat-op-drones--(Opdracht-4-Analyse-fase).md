@@ -52,7 +52,7 @@
 
 - welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 
-Definition of done
+**Definition of done**
 
 - gebruik de termen: gewaarwording, perceptie, sensorische input, registratie/meten
 - registreer de teamaspecten op je Wiki van je team
