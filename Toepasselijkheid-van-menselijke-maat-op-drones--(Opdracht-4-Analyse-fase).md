@@ -9,6 +9,13 @@
 4. Religie
 5. Perceptie
 
+**Ashley**
+- ziekte's
+- liefde
+- honger en dorst
+- vriendschap
+- pijn
+
 **Joelle**
 
 1. Emoties
@@ -34,6 +41,14 @@
 3. Waarnemen
 4. Meten
 5. Reageren (op geluid)
+
+**Ashley**
+
+- afstand meten
+- temperatuur voelen
+- bewegen
+- waarschuwen
+- geluid maken
 
 - welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 
