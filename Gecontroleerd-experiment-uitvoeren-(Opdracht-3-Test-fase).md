@@ -32,7 +32,7 @@ Video:
 
 https://www.youtube.com/watch?v=EY_Qhdq8DgE
 
-Definition of done
+**Definition of done**
 
 * video op youtube, vimeo of ...
 * vindbaar gemaakt op de team wiki
@@ -52,7 +52,8 @@ breng de volgende begrippen visueel in kaart:
 * dependant variable
 * constant variable
 Voer een gecontroleerd experiment uit, waarin deze begrippen logisch en nuttig terugkomen.
-Definition of done
+
+**Definition of done**
 
 indiviueel: een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
 team: een video, op youtube, vimeo of ..., vindbaar gemaakt op de team wiki
