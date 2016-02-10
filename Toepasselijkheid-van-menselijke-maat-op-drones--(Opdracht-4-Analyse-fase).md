@@ -51,6 +51,11 @@
 - geluid maken
 
 - welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
+- Alarmeren, omdat wij de gebruikers willen alarmeren dat zij niet te veel moeten eten kan het zijn dat we dit aan de hand van alamering willen doen.
+- Eigen wil, omdat de mens een eigen wil heeft moeten we dit meenemen in de volgende ontwerpcyclus, wij kunnen deze wil onderzoeken en kijken wat hun laat snacken.
+- Geluid horen/maken, doordat de mens het geluid hoort en schrikt van het eventuele alarm wordt deze eraan herinnert dat hij/zij niet mag eten.
+- Gevoel, 
+
 
 **Definition of done**
 
@@ -64,6 +69,9 @@ Verschil tussen perceptie en gewaarwording
 
 Een robot heeft perceptie, hij kan dingen in zijn omgeving meten (in de fysieke ruimte). Alleen een robot heeft geen mentale ruimte en heeft dus ook geen gewaarwording. Hij kan niet voelen en denken en dus ook niet gewaarworden. Een mens heeft ook perceptie want een mens kan ook meten en waarnemen en een mens heeft ook een mentale ruimte waardoor een mens kan gewaarworden. 
 
+_Ashley_
+
+Bij gewaarwording neemt de mens waardoor stimuli uit de omgeving. Daar hebben we zintuigen voor nodig. De zintuigen die de mens beschikt zijn gezichtsvermogen, reukzin, smaakzin, tastzin en het gehoor. Perceptie is de manier waarop je deze waarnemingen binnen krijgt en deze interpreteert. 
 ----------------------------------------------------------------------------------------------------------------
 
 * laat zien met een video dat de menselijke maat van toepassing is op drones
