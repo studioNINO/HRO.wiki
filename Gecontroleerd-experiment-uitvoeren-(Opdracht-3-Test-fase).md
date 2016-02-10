@@ -55,5 +55,5 @@ Voer een gecontroleerd experiment uit, waarin deze begrippen logisch en nuttig t
 
 **Definition of done**
 
-indiviueel: een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
-team: een video, op youtube, vimeo of ..., vindbaar gemaakt op de team wiki
+* indiviueel: een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
+* team: een video, op youtube, vimeo of ..., vindbaar gemaakt op de team wiki
