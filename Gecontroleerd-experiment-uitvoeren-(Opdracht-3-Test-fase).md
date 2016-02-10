@@ -12,4 +12,5 @@ Definition of done
 * vindbaar gemaakt op de team wiki
 
 https://www.youtube.com/watch?v=tUP8rFWzVt4
+
 https://www.youtube.com/watch?v=46R7Tnz0Fno
