@@ -19,3 +19,19 @@ Definition of done
 https://www.youtube.com/watch?v=tUP8rFWzVt4
 
 https://www.youtube.com/watch?v=46R7Tnz0Fno
+
+Samenvatting video 2:
+Basismethoden:
+
+Controled experiment:
+expiriment waarbij alles constant is gehouden behalve 1 variabele. Ook wel een eerlijke test.
+
+Variabel betekend ‘able to change’.
+Er zijn independent variables, dependent variables en control variables. Bij de independent variable vraag je je af wat je wil veranderen, bij de dependent variable vraag je je af wat gaat reageren op die verandering en bij de controlled variabel vraag je je af welke andere variabelen kunnen botsen met het expiriment.
+
+Identify the independent variable.
+Identify the dependent variable.
+Determine the control variables.
+
+Er mag maar 1 variable in het experiment anders zijn, als er andere variabelen ook verschillen is het expiriment niet gecontroleerd.
+
