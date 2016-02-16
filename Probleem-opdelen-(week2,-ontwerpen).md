@@ -9,3 +9,4 @@
 * heldere begin- en doelsitatie van het probleem op de teampagina
 * per student: een diagram om van A naar B te komen
 * per student: een omschrijving van een test die bewijst dat je het fout hebt
+
