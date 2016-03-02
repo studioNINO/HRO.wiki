@@ -30,3 +30,5 @@ https://www.youtube.com/watch?v=5suwAOaqQ8k&feature=youtu.be
 Speaker maakt tikkend geluid
 https://www.youtube.com/watch?v=rvEigh4RJPo&feature=youtu.be
 
+Gelukt Morse code met lampje
+https://www.youtube.com/watch?v=kK7CO3Fbkbw
