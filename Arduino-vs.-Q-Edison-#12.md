@@ -19,3 +19,13 @@ https://www.facebook.com/photo.php?fbid=909806292450409&set=a.909806069117098.10
 
 https://www.facebook.com/photo.php?fbid=909806269117078&set=a.909806069117098.1073741848.100002631414309&type=3&theater
 
+Lampje knippert op Arduino zelf
+https://www.youtube.com/watch?v=pNrLRWquSpA&feature=youtu.be
+
+Lampje knippert op Arduino met externe lampje
+https://www.youtube.com/watch?v=5suwAOaqQ8k&feature=youtu.be
+
+Speaker maakt tikkend geluid
+https://www.youtube.com/watch?v=rvEigh4RJPo&feature=youtu.be
+
+
