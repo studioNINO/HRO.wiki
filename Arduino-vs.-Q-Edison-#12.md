@@ -14,3 +14,8 @@ Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino
 
 code voor het knipperen van de LED in de Arduino, met commentaar
 individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom
+
+https://www.facebook.com/photo.php?fbid=909806292450409&set=a.909806069117098.1073741848.100002631414309&type=3&theater
+
+https://www.facebook.com/photo.php?fbid=909806269117078&set=a.909806069117098.1073741848.100002631414309&type=3&theater
+
