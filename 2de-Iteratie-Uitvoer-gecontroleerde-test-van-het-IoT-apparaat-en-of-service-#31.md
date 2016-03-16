@@ -16,4 +16,9 @@ Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
 Doe dit aan de hand van de in de modulewijzer beschreven Lab Report Guide; deze is te downloaden via N@tschool.
 Maak een plan van Aanpak voor week 06 t/m 08. Toon dit aan de docent.
 
+-----------------------------------------------------------------------------------------------------------------
+
+Het plan voor onze experiment gevisualiseerd:
 ![](https://www.mupload.nl/img/tjmvqcrdbzq.jpg)
+
+Video van Experiment:
