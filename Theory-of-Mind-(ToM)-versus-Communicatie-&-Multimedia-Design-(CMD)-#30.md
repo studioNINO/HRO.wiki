@@ -6,11 +6,11 @@ Bespreek de relatie tussen Autisme/ schizofrenie en ToM
 Bespreek wat de relevantie ”van inzicht hebben in ToM” voor CMD professionals
 Definition of Done
 
-Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
-1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?
-2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?
-3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?
-4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:  
+1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?  
+2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?  
+3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?  
+4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?   
 
 ***
 
