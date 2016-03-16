@@ -1,4 +1,4 @@
-Creëer je eigen experimenteer (test) ruimte als team
+**Creëer je eigen experimenteer (test) ruimte als team**
 Laat je inspireren door Experiments to create your own Innovation War Room
 Bestudeer deze video: Issues in Psychological Assessment: Reliability, Validity, and Bias
 Maak een top-view layout van je experimenteer (test) ruimte en beschrijf hoe je er gebruik van gaat maken (denk als functionaliteit zoals een Kaban Canvas)
@@ -11,7 +11,7 @@ Bespreek met je team aan welke van de volgende workshops van de RDM Makerspace j
  Workshop Industrial Robotics with Rhino3D
 Nota Bene: je kunt slechts deelnemen aan een enkele workshop; maak dus en zorgvuldige keuze!
 
-Definition of Done
+**Definition of Done**
 
 Maak een top-view layout van je experimenteer (test) ruimte en de functionaliteit beschrijving ervan vindbaar op de team Wiki.
 Maak de serie schetsen die benoemen / inzichtelijk maken wat de basis elementen zijn van een gedragsexperiment beschikbaar op de team Wiki.
