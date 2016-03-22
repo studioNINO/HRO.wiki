@@ -6,3 +6,5 @@ In je verslag zet je:
 * hoe weet je dat je sensor werkt?
 * beschrijf de technische eigenschappen van deze sensor
 * wat is een alternatief, als je het niet aan de praat krijgt?
+
+[https://www.youtube.com/watch?v=WsTY00Ek1qE](https://www.youtube.com/watch?v=WsTY00Ek1qE)
