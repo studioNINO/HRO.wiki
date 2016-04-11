@@ -5,4 +5,4 @@ Labjournaal Joëlle:
 https://docs.google.com/document/d/1zEWfa0IVDs0wlnmf1VCY3WucgbzN4P8rdlp2HtN6-yw/edit?usp=sharing
 
 Labjournaal Nino:
-https://docs.google.com/document/d/1HuLJAVODJAlPYTRchtKb9D5cLXFP9YULnInFO0YwMpQ/edit#
+https://docs.google.com/document/d/1HuLJAVODJAlPYTRchtKb9D5cLXFP9YULnInFO0YwMpQ/edit?usp=sharing
